@@ -1,6 +1,6 @@
 {
   "name": "taskriz",
-  "description": "Taskriz plugins for Claude Code.",
+  "description": "Taskriz v2 plugins for Claude Code — Human-in-the-Loop (HIL) requests, contacts, templates, and quotes.",
   "owner": {
     "name": "Appeggio"
   },
@@ -8,7 +8,7 @@
     {
       "name": "taskriz",
       "source": "./plugins/taskriz",
-      "description": "Send a person a request through Taskriz, an interface they answer in the app, browser or by email, and read their answer."
+      "description": "Human-in-the-Loop (HIL) assistant for Claude: ask people for approvals, structured answers, locations, or files via zero-login interactive cards, reuse templates and contacts, and gather ranked quotes while you keep the brake on every purchase."
     }
   ]
 }
